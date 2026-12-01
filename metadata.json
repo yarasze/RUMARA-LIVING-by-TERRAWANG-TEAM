@@ -1,0 +1,6 @@
+{
+  "name": "RUMARA LIVING",
+  "description": "Smart Home & Building Health Monitoring IoT application by Terrawang Team, Widyatama University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

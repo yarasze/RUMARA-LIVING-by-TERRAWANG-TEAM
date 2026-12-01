@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;margin:0;padding:0;background-color:#fbf8ff;color:#13193b;font-family:'Plus Jakarta Sans',sans-serif;-webkit-tap-highlight-color:transparent;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-secondary-fixed":"#25005a","surface-container":"#ececff","on-secondary-container":"#fffbff","on-error":"#ffffff","on-primary-container":"#c9d6ff","on-tertiary-fixed-variant":"#005320","primary":"#003f9e","on-surface":"#13193b","surface-container-lowest":"#ffffff","tertiary-fixed-dim":"#62df7d","inverse-surface":"#282e51","surface-container-high":"#e5e6ff","on-tertiary":"#ffffff","primary-fixed":"#dae2ff","background":"#fbf8ff","surface-dim":"#d3d8ff","tertiary-container":"#006c2d","on-primary":"#ffffff","secondary-fixed":"#eaddff","secondary-container":"#8a4cfc","surface-container-highest":"#dee0ff","on-primary-fixed-variant":"#0040a0","on-secondary":"#ffffff","on-secondary-fixed-variant":"#5a00c6","surface-container-low":"#f4f2ff","surface-bright":"#fbf8ff","primary-container":"#1456c8","error-container":"#ffdad6","inverse-on-surface":"#f0efff","surface":"#fbf8ff","tertiary":"#005120","on-surface-variant":"#434653","on-error-container":"#93000a","surface-tint":"#1757c9","on-background":"#13193b","on-primary-fixed":"#001847","tertiary-fixed":"#7ffc97","surface-variant":"#dee0ff","error":"#ba1a1a","secondary":"#712ae2","inverse-primary":"#b2c5ff","on-tertiary-fixed":"#002109","outline":"#737785","outline-variant":"#c3c6d6","secondary-fixed-dim":"#d2bbff","on-tertiary-container":"#72ef8c","primary-fixed-dim":"#b2c5ff"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","margin":"1rem","gutter-desktop":"1.5rem","space-2xl":"3rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2rem","margin-desktop":"2.5rem","space-lg":"1.5rem","gutter":"1.25rem","margin-tablet":"1.5rem"},"fontFamily":{"body-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"telemetry-numeral":["Plus Jakarta Sans"]},"fontSize":{"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"700"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg-mobile":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"700"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-xl-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.015em","fontWeight":"700"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.03em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"telemetry-numeral":["36px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"800"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(20,26,60,0.04)]"><div class="h-20 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0 flex-1"><div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-primary to-secondary-container flex items-center justify-center flex-shrink-0 shadow-[0_4px_12px_rgba(0,63,158,0.2)]"><span class="material-symbols-outlined text-on-primary text-[24px]">roofing</span></div><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface font-bold truncate leading-none">RUMARA LIVING</span><span class="font-label-sm text-[10px] text-on-surface-variant truncate uppercase tracking-wider font-semibold mt-1">BY TERRAWANG TEAM · WIDYATAMA UNIVERSITY</span></div></div><div class="flex items-center gap-2 flex-shrink-0"><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container text-tertiary font-label-sm text-label-sm font-semibold"><span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span><span>MQTT</span></div><div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-low text-on-surface"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><span class="font-label-md text-label-md font-semibold text-on-surface pr-1">Budi</span></div></div></div></header><main class="flex flex-col relative w-full pt-20 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Interactive script to sync active state on navigation tab without layout break -->
+<script>
+    (function() {
+      // Sync navigation tab state for "otomasi"
+      const navLinks = document.querySelectorAll('nav a[data-path]');
+      navLinks.forEach(link => {
+        if (link.getAttribute('data-path') === 'otomasi') {
+          link.classList.remove('text-on-surface-variant');
+          link.classList.add('text-primary-container', 'font-bold', 'bg-primary-fixed/40');
+        } else {
+          link.classList.remove('text-primary-container', 'font-bold', 'bg-primary-fixed/40');
+          link.classList.add('text-on-surface-variant');
+        }
+      });
+    })();
+  </script>
+<!-- Ambient Decorative Backdrop Elements (contained) -->
+<div class="relative px-margin py-space-md flex flex-col gap-space-lg max-w-2xl mx-auto w-full">
+<!-- SUB-BAR & REAL-TIME MQTT TELEMETRY STATUS -->
+<section class="flex flex-col gap-2.5">
+<!-- Top Pills & Latency -->
+<div class="flex flex-wrap items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold tracking-wide uppercase">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+          Smart Relay &amp; Actuator
+        </span>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-lowest text-tertiary shadow-sm">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary-fixed-dim opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-tertiary-container"></span>
+</span>
+<span class="font-label-sm text-label-sm font-bold tracking-tight text-on-surface">
+            ESP32-Relay #01 <span class="text-on-surface-variant font-normal">• 18ms MQTT</span>
+</span>
+</div>
+</div>
+<!-- Section Title & Narrative -->
+<div class="flex flex-col">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight font-bold">
+          Automation Center
+        </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Kendali saklar, katup air otomatis, dan otomasi skenario hunian secara real-time.
+        </p>
+</div>
+</section>
+<!-- QUICK SCENARIOS / SMART HOME MODES (2x2 Grid) -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary-container text-[18px]">auto_fix_high</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">Skenario Hunian Pintar</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold">4 Preset Terdaftar</span>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Mode Pulang ke Rumah -->
+<button class="group relative flex flex-col justify-between p-3.5 rounded-xl bg-surface-container-lowest text-left shadow-sm active:scale-[0.98] transition-all hover:shadow-md" type="button">
+<div class="flex items-start justify-between w-full mb-3">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed flex items-center justify-center text-primary-container shadow-sm">
+<span class="material-symbols-outlined text-[20px]">door_front</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[10px] font-semibold">
+              Siap
+            </span>
+</div>
+<div>
+<span class="font-headline-sm text-[14px] leading-tight font-bold text-on-surface block truncate">Pulang ke Rumah</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant line-clamp-2 mt-0.5">Nyalakan lampu utama &amp; buka kunci pintu</p>
+</div>
+</button>
+<!-- Mode Tidur Nyenyak (Active State) -->
+<button class="group relative flex flex-col justify-between p-3.5 rounded-xl bg-primary-container text-on-primary text-left shadow-md active:scale-[0.98] transition-all" type="button">
+<div class="flex items-start justify-between w-full mb-3">
+<div class="w-9 h-9 rounded-lg bg-surface-container-lowest/20 flex items-center justify-center text-on-primary shadow-sm backdrop-blur-sm">
+<span class="material-symbols-outlined text-[20px]">bedtime</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] font-bold inline-flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container animate-pulse"></span>
+              Aktif
+            </span>
+</div>
+<div>
+<span class="font-headline-sm text-[14px] leading-tight font-bold text-on-primary block truncate">Tidur Nyenyak</span>
+<p class="font-body-sm text-[11px] text-on-primary-container line-clamp-2 mt-0.5">Lampu redup &amp; gembok seluruh perimeter</p>
+</div>
+</button>
+<!-- Mode Tinggalkan Rumah -->
+<button class="group relative flex flex-col justify-between p-3.5 rounded-xl bg-surface-container-lowest text-left shadow-sm active:scale-[0.98] transition-all hover:shadow-md" type="button">
+<div class="flex items-start justify-between w-full mb-3">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary shadow-sm">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-[10px] font-semibold">
+              Siap
+            </span>
+</div>
+<div>
+<span class="font-headline-sm text-[14px] leading-tight font-bold text-on-surface block truncate">Tinggalkan Rumah</span>
+<p class="font-body-sm text-[11px] text-on-surface-variant line-clamp-2 mt-0.5">Kunci total, matikan lampu &amp; valve safety</p>
+</div>
+</button>
+<!-- Mode Darurat Pipa Air (Warning/Alert Aksen) -->
+<button class="group relative flex flex-col justify-between p-3.5 rounded-xl bg-error-container text-on-error-container text-left shadow-sm active:scale-[0.98] transition-all" type="button">
+<div class="flex items-start justify-between w-full mb-3">
+<div class="w-9 h-9 rounded-lg bg-on-error text-error flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">faucet</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-error text-on-error font-label-sm text-[10px] font-bold">
+              Darurat
+            </span>
+</div>
+<div>
+<span class="font-headline-sm text-[14px] leading-tight font-bold text-on-error-container block truncate">Isolasi Pipa Air</span>
+<p class="font-body-sm text-[11px] text-on-error-container/80 line-clamp-2 mt-0.5">Tutup semua solenoid katup seketika</p>
+</div>
+</button>
+</div>
+</section>
+<!-- DEVICE SWITCH CONTROLS PER ROOM: LIGHTS & ELECTRICAL -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">lightbulb</span>
+<h2 class="font-label-lg text-label-lg text-on-surface font-bold">Pencahayaan &amp; Listrik (Relay R01-R06)</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 Perangkat Aktif</span>
+</div>
+<div class="grid grid-cols-1 gap-2">
+<!-- R01: Ruang Tamu (ON) -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">light</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">Lampu Ruang Tamu</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate">Relay R01 • Konsumsi 28W • 220V</span>
+</div>
+</div>
+<button aria-label="Toggle Relay R01" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full bg-primary-container p-0.5 transition-colors duration-200 ease-in-out focus:outline-none" type="button">
+<span class="translate-x-5 pointer-events-none inline-block h-6 w-6 transform rounded-full bg-surface-container-lowest shadow-md ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<!-- R02: Kamar Tidur (OFF) -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-sm opacity-90">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">nightlight</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">Lampu Kamar Tidur</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate">Relay R02 • Daya 15W</span>
+</div>
+</div>
+<button aria-label="Toggle Relay R02" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full bg-surface-container-highest p-0.5 transition-colors duration-200 ease-in-out focus:outline-none" type="button">
+<span class="translate-x-0 pointer-events-none inline-block h-6 w-6 transform rounded-full bg-surface-container-lowest shadow-md ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<!-- R03: Lampu Dapur (OFF) -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-sm opacity-90">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">soup_kitchen</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">Lampu Dapur</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate">Relay R03 • Daya 20W</span>
+</div>
+</div>
+<button aria-label="Toggle Relay R03" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full bg-surface-container-highest p-0.5 transition-colors duration-200 ease-in-out focus:outline-none" type="button">
+<span class="translate-x-0 pointer-events-none inline-block h-6 w-6 transform rounded-full bg-surface-container-lowest shadow-md ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<!-- R04: Lampu Kamar Mandi (OFF) -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-sm opacity-90">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-surface-container text-on-surface-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">bathtub</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">Lampu Kamar Mandi</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate">Relay R04 • Daya 12W</span>
+</div>
+</div>
+<button aria-label="Toggle Relay R04" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full bg-surface-container-highest p-0.5 transition-colors duration-200 ease-in-out focus:outline-none" type="button">
+<span class="translate-x-0 pointer-events-none inline-block h-6 w-6 transform rounded-full bg-surface-container-lowest shadow-md ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<!-- R05: Lampu Ruang Keluarga (ON) -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">tv_gen</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">Lampu Ruang Keluarga</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate">Relay R05 • Daya 35W • Warm White</span>
+</div>
+</div>
+<button aria-label="Toggle Relay R05" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full bg-primary-container p-0.5 transition-colors duration-200 ease-in-out focus:outline-none" type="button">
+<span class="translate-x-5 pointer-events-none inline-block h-6 w-6 transform rounded-full bg-surface-container-lowest shadow-md ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+<!-- R06: Lampu Teras Depan (ON - LDR Sensor) -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">brightness_medium</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">Lampu Teras Depan</span>
+<span class="px-1.5 py-0.2 rounded bg-tertiary-fixed text-on-tertiary-fixed text-[9px] font-bold">LDR AUTO</span>
+</div>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate">Relay R06 • Sensor Otomatis Aktif</span>
+</div>
+</div>
+<button aria-label="Toggle Relay R06" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full bg-primary-container p-0.5 transition-colors duration-200 ease-in-out focus:outline-none" type="button">
+<span class="translate-x-5 pointer-events-none inline-block h-6 w-6 transform rounded-full bg-surface-container-lowest shadow-md ring-0 transition duration-200 ease-in-out"></span>
+</button>
+</div>
+</div>
+</section>
+<!-- DEVICE CONTROLS: ACCESS SECURITY & SOLENOID VALVES -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">shield</span>
+<h2 class="font-label-lg text-label-lg text-on-surface font-bold">Keamanan Akses &amp; Katup Solenoid</h2>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">Aman</span>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Pintu Utama Lock -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container text-on-tertiary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<div>
+<span class="font-headline-sm text-[14px] font-bold text-on-surface block leading-tight">Kunci Pintu Utama</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Smart Solenoid Lock 12V High-Security</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified_user</span>
+              TERKUNCI
+            </span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-3 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md font-semibold text-center hover:bg-surface-container-high transition-colors" type="button">
+              Buka Kunci (30d)
+            </button>
+<button class="py-2 px-3 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold text-center shadow-sm hover:bg-primary-container transition-colors" type="button">
+              Kunci Rapat
+            </button>
+</div>
+</div>
+<!-- Pintu Belakang Lock -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-tertiary-container text-on-tertiary flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<div>
+<span class="font-headline-sm text-[14px] font-bold text-on-surface block leading-tight">Kunci Pintu Belakang</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">Smart Solenoid Lock 12V • Teras Belakang</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">verified_user</span>
+              TERKUNCI
+            </span>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-3 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md font-semibold text-center hover:bg-surface-container-high transition-colors" type="button">
+              Buka Kunci (30d)
+            </button>
+<button class="py-2 px-3 rounded-lg bg-primary text-on-primary font-label-md text-label-md font-bold text-center shadow-sm hover:bg-primary-container transition-colors" type="button">
+              Kunci Rapat
+            </button>
+</div>
+</div>
+<!-- Katup Solenoid Pipa Utama Depan -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-primary-fixed text-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[20px]">water_bottle</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[14px] font-bold text-on-surface truncate">Katup Pipa Utama Depan</span>
+<span class="font-body-sm text-[12px] text-on-surface-variant truncate">Solenoid S01 • Aliran Normal PDAM</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold flex items-center gap-1 flex-shrink-0">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+            TERBUKA
+          </span>
+</div>
+<!-- Katup Solenoid Area Cuci (ALERT STATE S03) -->
+<div class="p-3.5 rounded-xl bg-error-container/30 shadow-sm flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-xl bg-error text-on-error flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[20px]">water_damage</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[14px] font-bold text-on-error-container truncate">Solenoid Area Cuci (S03)</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">Proteksi Kebocoran Aktif Otomatis</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-error text-on-error font-label-sm text-[10px] font-bold flex items-center gap-1 flex-shrink-0">
+<span class="material-symbols-outlined text-[12px]">warning</span>
+              TERTUTUP
+            </span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-body-sm text-[11px] text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-error">info</span>
+              Dipicu sensor genangan air pukul 10:41 WIB
+            </span>
+<button class="px-2.5 py-1 rounded-md bg-surface-container-lowest text-primary-container font-label-sm text-label-sm font-bold shadow-sm hover:bg-surface-container" type="button">
+              Reset Katup
+            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- ACTIVE AUTOMATION SCHEDULES -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+<h2 class="font-label-lg text-label-lg text-on-surface font-bold">Jadwal Otomasi Berjalan</h2>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">3 Aktif</span>
+</div>
+<div class="flex flex-col gap-2">
+<!-- Jadwal 1: Fajar & Senja -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">routine</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[13px] font-bold text-on-surface truncate">Otomasi Lampu Fajar &amp; Senja</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">ON 17:45 • OFF 05:30 (Setiap Hari)</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] font-bold flex-shrink-0">
+            Aktif
+          </span>
+</div>
+<!-- Jadwal 2: Isi Toren Air Otomatis -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-primary-fixed text-primary-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">waves</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[13px] font-bold text-on-surface truncate">Isi Toren Air Otomatis</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">ON: &lt;25% • OFF: ≥90% (Sensor Level)</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] font-bold flex-shrink-0">
+            Aktif
+          </span>
+</div>
+<!-- Jadwal 3: Kunci Otomatis Pintu Malam -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[18px]">lock_clock</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[13px] font-bold text-on-surface truncate">Kunci Otomatis Pintu Malam</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant truncate">Pukul 22:00 WIB kunci otomatis semua akses</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-[10px] font-bold flex-shrink-0">
+            Aktif
+          </span>
+</div>
+<!-- Button + Tambah Rutinitas Otomasi Baru -->
+<button class="w-full mt-1 py-3 px-4 rounded-xl bg-surface-container-high text-primary-container hover:bg-surface-container-highest transition-all flex items-center justify-center gap-2 font-label-lg text-label-lg font-bold shadow-sm active:scale-[0.99]" type="button">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+          Tambah Rutinitas Otomasi Baru
+        </button>
+</div>
+</section>
+<!-- REAL-TIME COMMAND EXECUTION LOG (MQTT ACTIVITY) -->
+<section class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">terminal</span>
+<h2 class="font-label-lg text-label-lg text-on-surface font-bold">Log Eksekusi Perintah MQTT Terakhir</h2>
+</div>
+<div class="flex items-center gap-1 text-[11px] text-tertiary font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+          Live Stream
+        </div>
+</div>
+<div class="rounded-xl bg-surface-container-lowest shadow-sm p-3.5 flex flex-col divide-y divide-surface-container">
+<!-- Log Item 1 -->
+<div class="py-2.5 first:pt-0 flex items-start gap-3">
+<span class="font-label-sm text-[10px] font-mono text-on-surface-variant pt-0.5 whitespace-nowrap">10:41:22</span>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[12px] font-bold text-error leading-tight">
+              Solenoid Cabang Area Cuci → CLOSED
+            </span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">
+              Trigger: Sensor Kebocoran S03 (Status Pipa Kritis)
+            </span>
+</div>
+</div>
+<!-- Log Item 2 -->
+<div class="py-2.5 flex items-start gap-3">
+<span class="font-label-sm text-[10px] font-mono text-on-surface-variant pt-0.5 whitespace-nowrap">08:30:15</span>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[12px] font-bold text-primary leading-tight">
+              Pompa Pengisian Toren → OFF
+            </span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">
+              Trigger: Level Toren 78% Cukup (Batas Threshold Operasional)
+            </span>
+</div>
+</div>
+<!-- Log Item 3 -->
+<div class="py-2.5 flex items-start gap-3">
+<span class="font-label-sm text-[10px] font-mono text-on-surface-variant pt-0.5 whitespace-nowrap">06:00:00</span>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[12px] font-bold text-on-surface leading-tight">
+              Lampu Teras Depan → OFF
+            </span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">
+              Trigger: Penjadwalan Subuh &amp; Sensor Cahaya Terang
+            </span>
+</div>
+</div>
+<!-- Log Item 4 -->
+<div class="py-2.5 last:pb-0 flex items-start gap-3">
+<span class="font-label-sm text-[10px] font-mono text-on-surface-variant pt-0.5 whitespace-nowrap">22:00:00</span>
+<div class="flex flex-col min-w-0">
+<span class="font-headline-sm text-[12px] font-bold text-tertiary-container leading-tight">
+              Kunci Pintu Utama &amp; Belakang → LOCKED
+            </span>
+<span class="font-body-sm text-[11px] text-on-surface-variant mt-0.5">
+              Trigger: Rutinitas Jam Malam (Skenario Hunian Aman)
+            </span>
+</div>
+</div>
+</div>
+</section>
+<!-- HARDWARE SPECIFICATION & R&D FOOTER BADGE -->
+<footer class="mt-2 mb-6 p-4 rounded-xl bg-surface-container-low text-center flex flex-col items-center gap-1.5">
+<div class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">developer_board</span>
+<span class="font-label-md text-label-md font-bold text-on-surface">ESP32 8-Channel Relay Module Architecture</span>
+</div>
+<p class="font-body-sm text-[11px] text-on-surface-variant leading-relaxed max-w-sm">
+        RS485 Industrial Bus / Realtime MQTT Broker • Riset R&amp;D Widyatama University TerraWang Team
+      </p>
+<div class="flex items-center gap-3 mt-1 text-[10px] text-on-surface-variant font-semibold">
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Firmware v2.4.12</span>
+<span>•</span>
+<span>Node ID: RUMARA-RELAY-01</span>
+</div>
+</footer>
+</div>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(20,26,60,0.06)]" data-active-classes="text-primary-container font-bold bg-primary-fixed/40"><div class="flex items-center justify-between px-1 h-20 overflow-x-auto no-scrollbar gap-1"><a class="flex flex-col items-center justify-center min-w-[46px] flex-1 h-16 rounded-xl text-on-surface-variant transition-all hover:text-on-surface gap-0.5" data-path="beranda" href="#"><span class="material-symbols-outlined text-[20px]">home</span><span class="font-label-sm text-[10px] tracking-tight truncate leading-tight">Beranda</span></a><a class="flex flex-col items-center justify-center min-w-[46px] flex-1 h-16 rounded-xl text-on-surface-variant transition-all hover:text-on-surface gap-0.5" data-path="monitor" href="#"><span class="material-symbols-outlined text-[20px]">vital_signs</span><span class="font-label-sm text-[10px] tracking-tight truncate leading-tight">Monitor</span></a><a class="flex flex-col items-center justify-center min-w-[46px] flex-1 h-16 rounded-xl text-on-surface-variant transition-all hover:text-on-surface gap-0.5" data-path="peta" href="#"><span class="material-symbols-outlined text-[20px]">map</span><span class="font-label-sm text-[10px] tracking-tight truncate leading-tight">Peta</span></a><a class="flex flex-col items-center justify-center min-w-[46px] flex-1 h-16 rounded-xl text-on-surface-variant transition-all hover:text-on-surface gap-0.5" data-path="kualitas" href="#"><span class="material-symbols-outlined text-[20px]">water_drop</span><span class="font-label-sm text-[10px] tracking-tight truncate leading-tight">Kualitas</span></a><a class="flex flex-col items-center justify-center min-w-[46px] flex-1 h-16 rounded-xl text-on-surface-variant transition-all hover:text-on-surface gap-0.5" data-path="pipa" href="#"><span class="material-symbols-outlined text-[20px]">plumbing</span><span class="font-label-sm text-[10px] tracking-tight truncate leading-tight">Pipa</span></a><a class="flex flex-col items-center justify-center min-w-[46px] flex-1 h-16 rounded-xl text-on-surface-variant transition-all hover:text-on-surface gap-0.5" data-path="otomasi" href="#"><span class="material-symbols-outlined text-[20px]">toggle_on</span><span class="font-label-sm text-[10px] tracking-tight truncate leading-tight">Otomasi</span></a><a class="flex flex-col items-center justify-center min-w-[46px] flex-1 h-16 rounded-xl text-on-surface-variant transition-all hover:text-on-surface gap-0.5" data-path="denah" href="#"><span class="material-symbols-outlined text-[20px]">layers</span><span class="font-label-sm text-[10px] tracking-tight truncate leading-tight">Denah</span></a><a class="flex flex-col items-center justify-center min-w-[46px] flex-1 h-16 rounded-xl text-on-surface-variant transition-all hover:text-on-surface gap-0.5" data-path="notifikasi" href="#"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="font-label-sm text-[10px] tracking-tight truncate leading-tight">Notifikasi</span></a></div></nav></body></html>
